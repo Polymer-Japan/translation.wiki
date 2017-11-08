@@ -1,0 +1,1 @@
+* [textlintについて記載されたLIGさんの記事](https://liginc.co.jp/342157)
