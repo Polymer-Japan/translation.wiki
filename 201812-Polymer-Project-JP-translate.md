@@ -29,5 +29,5 @@
 
 ```sh
 cd [project_dir]/docs
-jekyll build # or jekyll serve -w
+jekyll build # or jekyll serve -w -P 8080
 ```
