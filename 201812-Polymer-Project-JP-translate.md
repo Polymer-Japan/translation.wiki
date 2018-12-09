@@ -25,7 +25,7 @@
 
 ### ローカルでの確認方法
 
-各サイトの生成には[Jekyll](https://jekyllrb-ja.github.io/)が使われており、JPサイトのビルドやデプロイでは[Google Cloud Build](https://cloud.google.com/cloud-build/?hl=ja)(例: li-html-jpの[cloudbuild.yaml](/Polymer-Japan/lit-html-docs-jp/blob/jp-transrate/docs/cloudbuild.yaml))を経由してます。
+各サイトの生成には[Jekyll](https://jekyllrb-ja.github.io/)が使われており、JPサイトのビルドやデプロイでは[Google Cloud Build](https://cloud.google.com/cloud-build/?hl=ja)(例: li-html-jpの[cloudbuild.yaml](/Polymer-Japan/lit-html-docs-jp/blob/jp-translate/docs/cloudbuild.yaml))を経由してます。
 
 ```sh
 cd [project_dir]/docs
