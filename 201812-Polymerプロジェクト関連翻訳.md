@@ -1,0 +1,24 @@
+## 概要
+
+そろそろ1.0のlit-htmlやLitElementがリリースがされそうですね。
+ガラっと変ることはないでしょうが、日本でもできるだけ早く多くの人に興味をもってもらえればです。
+
+## 翻訳作業について
+
+[進捗管理表](/Polymer-Japan/translation/projects/2)を元に、各自でゆるく自由に
+
+* Ideas: 要望など思いつきを入れていく
+* ToDo: やろうと思ったらまずToDoにいれる
+* WIP: 実際に作業しはじめたら作業中とする
+* Review: 目処ができてレビューしてもらいたい場合
+* Done or Published: 作業済み、公開済み
+
+現状原文はコメントアウト等でそのまま残すようにしていますが、よい方法があれば適当に(本家`master`が更新された時にうまく取り込めるように)。
+
+- `jp-translate`ブランチの各Markdownを更新すれば自動でビルド、デプロイされます。
+- そのままPushでも`jp-translate`へプルリクエストでもなんでもOKです。
+
+## クイックスタート
+
+1. lit-htmlのトップページの[index.md](https://github.com/Polymer-Japan/lit-html-docs-jp/edit/jp-transrate/docs/index.md)を編集
+2. `commit changes`ボタンをクリックすれば、数分後に[lit-htmlのトップページ](https://lit-html.polymer-jp.org/)が更新されます!
