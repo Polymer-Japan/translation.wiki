@@ -22,3 +22,12 @@
 
 1. GitHubのWeb上でlit-htmlのトップページの[index.md](https://github.com/Polymer-Japan/lit-html-docs-jp/edit/jp-transrate/docs/index.md)を編集
 2. `commit changes`ボタンをクリックすれば、数分後に[lit-htmlのトップページ](https://lit-html.polymer-jp.org/)が更新されます!
+
+## ローカルでの確認方法
+
+各サイトの生成には[Jekyll](https://jekyllrb-ja.github.io/)が使われており、JPサイトのビルドやデプロイでは[Google Cloud Build](https://cloud.google.com/cloud-build/?hl=ja)(設定ファイル例: li-html-jpの[cloudbuild.yaml](/Polymer-Japan/lit-html-docs-jp/blob/jp-transrate/docs/cloudbuild.yaml))を経由しているので、そこにローカルでも動くスクリプトが書かれています。
+
+```sh
+cd [project_dir]/docs
+jekyll build # or jekyll serve -w
+```
